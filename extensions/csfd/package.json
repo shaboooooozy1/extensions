@@ -18,7 +18,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^2.15.0",
+    "@raycast/api": "^1.94.3",
     "@raycast/utils": "^1.17.0",
     "node-csfd-api": "^5.7.0"
   },

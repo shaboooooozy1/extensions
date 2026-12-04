@@ -37,7 +37,7 @@
     "@raycast/eslint-config": "1.0.11",
     "@types/node": "22.7.5",
     "@types/react": "18.3.11",
-    "@typescript-eslint/eslint-plugin": "^8.8.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "eslint": "^8.51.0",
     "prettier": "^3.3.3",
     "tsm": "^2.3.0",

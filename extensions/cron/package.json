@@ -333,7 +333,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.104.3",
+    "@raycast/api": "^2.15.1",
     "@raycast/utils": "^2.2.2",
     "calendar": "^0.1.1",
     "date-fns": "^3.6.0",

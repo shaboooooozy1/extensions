@@ -30,7 +30,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.91.2",
+    "@raycast/api": "^2.15.1",
     "@raycast/utils": "^1.17.0",
     "node-fetch": "^2.6.7"
   },

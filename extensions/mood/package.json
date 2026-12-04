@@ -131,7 +131,7 @@
     ]
   },
   "dependencies": {
-    "@raycast/api": "^1.93.0",
+    "@raycast/api": "^2.15.1",
     "@raycast/utils": "^1.18.1"
   },
   "devDependencies": {

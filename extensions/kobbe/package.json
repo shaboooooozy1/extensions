@@ -127,7 +127,7 @@
     "publish": "ray publish"
   },
   "dependencies": {
-    "@raycast/api": "^1.104.19",
+    "@raycast/api": "^2.16.1",
     "@raycast/utils": "^2.3.0",
     "react": "19.0.0"
   },

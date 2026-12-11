@@ -270,7 +270,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.103.0",
+    "@raycast/api": "^2.16.1",
     "@raycast/utils": "^2.2.1",
     "dayjs": "^1.11.19",
     "openapi-fetch": "^0.17.0"

@@ -141,7 +141,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.104.1",
+    "@raycast/api": "^2.16.1",
     "@raycast/utils": "^2.2.3",
     "@types/semver": "^7.7.1",
     "nanoid": "^3.3.7",

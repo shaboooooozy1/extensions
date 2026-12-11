@@ -196,7 +196,7 @@
     ]
   },
   "dependencies": {
-    "@raycast/api": "^1.104.11",
+    "@raycast/api": "^2.16.1",
     "@raycast/utils": "^2.2.3",
     "file-url": "^4.0.0",
     "plist": "^3.1.0"
@@ -206,7 +206,7 @@
     "@types/node": "25.5.2",
     "@types/plist": "^3.0.5",
     "@types/react": "19.2.14",
-    "eslint": "^10.2.0",
+    "eslint": "^10.16.0",
     "prettier": "^3.8.1",
     "typescript": "^6.0.2"
   },

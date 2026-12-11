@@ -258,7 +258,7 @@
     ]
   },
   "dependencies": {
-    "@raycast/api": "^1.93.0",
+    "@raycast/api": "^2.16.1",
     "@raycast/utils": "^1.19.1",
     "better-sqlite3": "12.1.1",
     "bindings": "^1.5.0",

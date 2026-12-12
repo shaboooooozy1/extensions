@@ -104,13 +104,13 @@
     "run-applescript": "6.1.0"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "1.0.5",
+    "@raycast/eslint-config": "2.2.0",
     "@types/kafkajs": "1.9.0",
     "@types/node": "18.14.2",
     "@types/react": "18.0.28",
-    "@typescript-eslint/eslint-plugin": "5.53.0",
-    "@typescript-eslint/parser": "5.54.0",
-    "eslint": "8.35.0",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "4.6.0",
     "prettier": "2.8.8",
     "typescript": "4.9.5"

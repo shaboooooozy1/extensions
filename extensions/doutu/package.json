@@ -28,11 +28,11 @@
     "uuid": "^11.1.1"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "^1.0.8",
+    "@raycast/eslint-config": "^2.2.0",
     "@types/node": "20.11.16",
     "@types/react": "18.2.51",
     "@types/uuid": "^9.0.8",
-    "eslint": "^8.56.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.2.5",
     "typescript": "^5.4.5"
   },

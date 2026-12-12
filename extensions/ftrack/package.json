@@ -65,10 +65,10 @@
     "slugify": "^1.6.6"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "^1.0.5",
+    "@raycast/eslint-config": "^2.2.0",
     "@types/node": "18.16.2",
     "@types/react": "18.2.0",
-    "eslint": "^8.39.0",
+    "eslint": "^10.17.0",
     "prettier": "^2.8.8",
     "typescript": "^5.0.4"
   },

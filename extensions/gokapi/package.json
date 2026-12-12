@@ -53,11 +53,11 @@
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "^1.0.11",
+    "@raycast/eslint-config": "^2.2.0",
     "@types/node": "20.8.10",
     "@types/qrcode": "^1.5.5",
     "@types/react": "18.3.3",
-    "eslint": "^8.57.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.3.3",
     "typescript": "^5.4.5"
   },

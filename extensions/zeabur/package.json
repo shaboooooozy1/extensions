@@ -101,7 +101,7 @@
   "dependencies": {
     "@raycast/api": "^1.102.6",
     "@raycast/utils": "^2.2.1",
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "date-fns": "^4.1.0",
     "ignore": "^7.0.5",
     "node-fetch": "^3.3.2"

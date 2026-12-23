@@ -23,7 +23,7 @@
     "@raycast/api": "^1.54.1",
     "@raycast/utils": "^1.8.0",
     "node-fetch": "^3.3.1",
-    "plist": "^3.0.6"
+    "plist": "^5.0.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "1.0.6",

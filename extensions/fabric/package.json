@@ -45,7 +45,7 @@
   "dependencies": {
     "@raycast/api": "^1.92.1",
     "@raycast/utils": "^1.17.0",
-    "@tiptap/html": "^3.35.3",
+    "@tiptap/html": "^2.7.2",
     "@tiptap/starter-kit": "2.7.2",
     "marked": "^15.0.7",
     "node-fetch": "^3.3.2",

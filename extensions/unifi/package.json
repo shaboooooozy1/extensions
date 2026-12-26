@@ -172,7 +172,7 @@
     "publish": "npx @raycast/api@latest publish"
   },
   "overrides": {
-    "axios": "^1.18.0",
+    "axios": "^1.23.0",
     "minimatch": "^10.0.1",
     "picomatch": "^4.0.4",
     "ws": "^8.21.0",

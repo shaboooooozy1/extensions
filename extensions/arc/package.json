@@ -1211,7 +1211,7 @@
     "lodash": "^4.17.23",
     "nanoid": "^5.1.16",
     "pinyin-pro": "^3.25.0",
-    "semver": "^7.3.8"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^1.0.11",

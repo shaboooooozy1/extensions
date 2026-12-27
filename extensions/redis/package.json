@@ -68,9 +68,9 @@
   "dependencies": {
     "@raycast/api": "^1.40.1",
     "@raycast/utils": "^1.4.8",
-    "axios": "^1.8.4",
+    "axios": "^1.22.0",
     "node-fetch": "^3.2.10",
-    "node-html-parser": "^6.1.1",
+    "node-html-parser": "^9.0.23",
     "redis": "^4.3.1"
   },
   "devDependencies": {

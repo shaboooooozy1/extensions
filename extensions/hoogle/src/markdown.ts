@@ -1,5 +1,4 @@
-import { Parser } from "htmlparser2";
-import { Handler } from "htmlparser2/lib/Parser";
+import { Parser, type Handler } from "htmlparser2";
 
 type ListType = "ul" | "ol";
 
